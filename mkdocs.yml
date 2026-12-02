@@ -46,6 +46,7 @@ nav:
   - Home: index.md
   - Entities: entities/
   - About: about.md
+  - Homepage: https://www.pinedance.click
 
 markdown_extensions:
   - pymdownx.highlight:
